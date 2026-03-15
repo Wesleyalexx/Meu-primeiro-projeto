@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap')
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+ background-color: #f4f0ea;
+ color: #798279 ;
+ font-family: "Roboto", sans-serif;
+ font-weight: 400;
+}
+header{
+    padding: 2rem;
+    background-color: #e3d9c9;
+    text-align: center;
+}
+main{
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+    section {
+        display: flex;
+        flex-direction: column;
+        gap
+    }
